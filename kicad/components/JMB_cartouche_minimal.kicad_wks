@@ -1,0 +1,26 @@
+(kicad_wks
+	(version 20231118)
+	(generator "pl_editor")
+	(generator_version "8.0")
+	(setup
+		(textsize 1.5 1.5)
+		(linewidth 0.15)
+		(textlinewidth 0.15)
+		(left_margin 10)
+		(right_margin 10)
+		(top_margin 10)
+		(bottom_margin 10)
+	)
+	(tbtext "Date: ${ISSUE_DATE}"
+		(name "")
+		(pos 53.98 -5.7998)
+	)
+	(tbtext "Fichier: ${FILENAME}"
+		(name "")
+		(pos 130.589 -5.098)
+	)
+	(tbtext "NOMS: ${COMPANY}\n"
+		(name "")
+		(pos 224.569 -5.0978)
+	)
+)

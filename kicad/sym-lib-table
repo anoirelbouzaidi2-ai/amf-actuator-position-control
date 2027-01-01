@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "00-JMB-ENIB-ACE")(type "KiCad")(uri "${KIPRJMOD}/components/symbols/JM_BOURGEOT-for-ENIB.kicad_sym")(options "")(descr ""))
+)
